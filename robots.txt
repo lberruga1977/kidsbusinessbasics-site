@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /pack/
+Disallow: /gift/
+Disallow: /bundle/
 
 Sitemap: https://kidsbusinessbasics.com/sitemap.xml
