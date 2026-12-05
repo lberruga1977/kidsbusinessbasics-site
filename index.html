@@ -23,6 +23,26 @@
 <meta name="twitter:title" content="Kids Business Basics — One idea. Five minutes.">
 <meta name="twitter:description" content="Money and business basics for kids ages 7–12, and a free Gift Money Starter Kit for parents.">
 <meta name="twitter:image" content="https://kidsbusinessbasics.com/assets/og-card-1200x630.png">
+<style>
+/* Hero first-screen match to the Meta Planner ad (Dec 5 2026): kit image and button stay in the first phone screen. */
+.hero{grid-template-columns:1.12fr .88fr;grid-template-areas:"head art" "body art";gap:0 56px;align-items:start}
+.hero-head{grid-area:head;align-self:end}
+.hero-body{grid-area:body;align-self:start}
+.art.art-kit{grid-area:art;align-self:center;max-width:400px;justify-self:end}
+.art.art-kit img{width:100%}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;grid-template-areas:"head" "art" "body";gap:0;padding:28px 0 28px}
+  .hero-head h1{margin-bottom:12px}
+  .hero-head .tagline{margin-bottom:18px}
+  .art.art-kit{justify-self:center;max-width:210px;width:100%;margin:0 0 22px}
+}
+@media (max-width:430px){
+  .hero{padding:22px 0 24px}
+  .hero-head .eyebrow{font-size:.8rem;margin-bottom:8px}
+  .hero-head h1{font-size:1.9rem}
+  .hero-head .tagline{font-size:1.25rem;margin-bottom:14px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,24 +57,24 @@
 </div></header>
 <main id="main" class="wrap">
 <section class="hero" aria-labelledby="hero-title">
-  <div>
+  <div class="hero-head">
     <p class="eyebrow">For kids ages <span class="age-range">7–12</span> and their <span class="nowrap">grown-ups</span></p>
-    <h1 id="hero-title">Money and Business Basics for Kids Ages&nbsp;<span class="age-range">7–12</span></h1>
+    <h1 id="hero-title">Free Gift Money <span class="nowrap">Starter Kit</span></h1>
     <p class="tagline">One idea. Five minutes.</p>
+  </div>
+  <div class="art art-kit">
+    <img
+      src="/assets/starter-kit-planner-1080x1350.png"
+      width="1080" height="1350"
+      alt="Page 1 of the free Gift Money Starter Kit: a Save, Spend, and Share planner for kids ages 7–12 and a grown-up to fill in together.">
+  </div>
+  <div class="hero-body">
     <p class="intro">From lemonade stands to selling drawings, explore money and business through simple examples you can talk about together.</p>
     <div class="buttons">
-      <a class="button" href="https://kids-business-basics-grkzf8.subscribepage.io">Get the free Starter Kit</a>
+      <a class="button" id="cta-hero-starter-kit" href="https://kids-business-basics-grkzf8.subscribepage.io" data-goatcounter-click="cta-hero-starter-kit" data-goatcounter-title="Hero button: Get the free Starter Kit">Get the free Starter Kit</a>
       <a class="button secondary" href="https://www.youtube.com/@KidsBusinessBasicsChannel">Or watch the lessons on YouTube</a>
     </div>
     <p class="meta">Free · occasional emails · for parents and caregivers 18+. We'll email a free Gift Money Starter Kit after you confirm. Your welcome email also links the free parent guide. <a href="/downloads/Kids-Business-Basics-Parent-Guide.pdf">The parent guide is also here as a direct PDF download (4 pages).</a></p>
-  </div>
-  <div class="art">
-    <img
-      src="/assets/maya-leo-hosts-864x1152.jpg"
-      srcset="/assets/maya-leo-hosts-432x576.jpg 432w, /assets/maya-leo-hosts-864x1152.jpg 864w"
-      sizes="(max-width:860px) 340px, 400px"
-      width="864" height="1152"
-      alt="Maya and Leo, the two 3D cartoon visual hosts of Kids Business Basics, smiling side by side.">
   </div>
 </section>
 
@@ -157,6 +177,7 @@
         return data
       }
       window.goatcounter.count()
+      if (window.goatcounter.bind_events) window.goatcounter.bind_events()
     }, 50)
   })()
 </script>
