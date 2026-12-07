@@ -52,7 +52,14 @@
 <script>
   /* Hand-off to the shop: forward only the five UTM keys (Compliance F1). No hash. */
   (function () {
-    var q = (location.search || '').replace(/^\?/, '').split('&').filter(function (p) { return /^utm_(source|medium|campaign|term|content)=[^&]+$/i.test(p) }).join('&');
+    var ok = {};
+    (location.search || '').replace(/^\?/, '').split('&').forEach(function (p) {
+      var i = p.indexOf('='), k = p.slice(0, i).toLowerCase(), v = p.slice(i + 1);
+      if (i < 1 || !/^utm_(source|medium|campaign|term|content)$/.test(k)) return;
+      try { v = decodeURIComponent(v.replace(/\+/g, ' ')) } catch (e) { return }
+      if (/^[A-Za-z0-9_-]{1,40}$/.test(v)) ok[k] = v;
+    });
+    var q = Object.keys(ok).map(function (k) { return k + '=' + ok[k] }).join('&');
     var dest = "https://shop.kidsbusinessbasics.com/l/worksheet-pack" + (q ? '?' + q : '');
     var link = document.getElementById("shop-link")
     if (link) link.href = dest
