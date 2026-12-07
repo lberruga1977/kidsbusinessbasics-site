@@ -391,3 +391,10 @@ picture{display:block}
   .site-nav .header-link{padding:0;line-height:1.2}
   .site-nav .header-cta{flex:1 1 100%;width:100%;margin-top:4px}
 }
+/* F-10 (EduVisual): on button pages at 768-934px the brand name wrapped and ran under Lessons. Same wrapped header as 431-767, only when a header button is present. 935px and up, and pages without the button, are unchanged. Exact CSS from evidence/F10_suggested_css.css. */
+@media (min-width:768px) and (max-width:934px){
+  .site-header .wrap:has(.header-cta){flex-wrap:wrap}
+  .site-nav:has(.header-cta){flex-wrap:wrap;width:100%;gap:0 8px;justify-content:space-between}
+  .site-nav:has(.header-cta) .header-link{padding:0;line-height:1.2}
+  .site-nav .header-cta{flex:1 1 100%;width:100%;margin-top:4px;padding:8px 18px}
+}
