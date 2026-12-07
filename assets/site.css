@@ -384,3 +384,10 @@ picture{display:block}
 }
 /* N-2: wrapped button labels were left-aligned inside the centred flex box. */
 .button{text-align:center}
+/* F-09 (EduVisual): at 431-767px the nav overflowed sideways. Same rules as the 430px-and-below phone header: hide the "channel" word, let the nav wrap, full-width header button. 768px and up is untouched. */
+@media (min-width:431px) and (max-width:767px){
+  .header-link span{display:none}
+  .site-nav{flex-wrap:wrap;width:100%;gap:0 8px;justify-content:space-between}
+  .site-nav .header-link{padding:0;line-height:1.2}
+  .site-nav .header-cta{flex:1 1 100%;width:100%;margin-top:4px}
+}
