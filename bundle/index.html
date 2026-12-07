@@ -24,7 +24,7 @@
   <p><a class="button" id="shop-link" href="https://shop.kidsbusinessbasics.com/l/holiday-bundle">Open the Holiday Bundle</a></p>
 </main>
 <footer><div class="wrap">
-  <p class="footer-brand">Kids Business Basics · One idea. Five minutes.</p>
+  <p class="footer-brand">Kids Business Basics<span aria-hidden="true"> · </span><span class="nowrap">One idea. Five minutes.</span></p>
   <p class="notice">Kids Business Basics provides educational content, not personalized financial, investment, tax or legal advice. Examples are simplified and no earnings, financial or learning outcomes are guaranteed. Please supervise children during real purchases, selling and any sharing of personal information.</p>
   <p>This page has no advertising scripts or cookies. A cookieless visitor counter (GoatCounter) counts page visits; see the <a href="/privacy/">Privacy note</a>. The Holiday Bundle link opens Gumroad, an external store.</p>
   <p><a href="/privacy/">Privacy note</a><span aria-hidden="true"> · </span><a href="/terms/">Terms</a></p>
@@ -49,9 +49,10 @@
 <script data-goatcounter="https://kidsbusinessbasics.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 <script>
-  /* Hand-off to the shop: keep the visitor's query string and hash (UTMs, codes), count the visit first. */
+  /* Hand-off to the shop: forward only the five UTM keys (Compliance F1). No hash. */
   (function () {
-    var dest = "https://shop.kidsbusinessbasics.com/l/holiday-bundle" + location.search + location.hash
+    var q = (location.search || '').replace(/^\?/, '').split('&').filter(function (p) { return /^utm_(source|medium|campaign|term|content)=[^&]+$/i.test(p) }).join('&');
+    var dest = "https://shop.kidsbusinessbasics.com/l/holiday-bundle" + (q ? '?' + q : '');
     var link = document.getElementById("shop-link")
     if (link) link.href = dest
     var done = false
