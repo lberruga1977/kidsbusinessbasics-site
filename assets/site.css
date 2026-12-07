@@ -370,8 +370,17 @@ picture{display:block}
   .site-nav .header-link{padding:0;line-height:1.2;font-size:1rem}
   .site-nav .header-cta{flex:1 1 100%;width:100%;margin-top:4px}
 }
-/* F-01 (EduVisual): tighter nav gap and header-button padding so the bar stays one 77px row at 1100, 1280, 1440 and 1920. */
+/* F-01 (EduVisual): tighter nav gap and header-button padding so the bar stays one 77px row at 1100+. */
 @media (min-width:861px){
   .site-nav{gap:14px}
   .site-nav .header-cta{padding:8px 14px}
 }
+/* N-1: between 861 and ~1070 the header still wrapped to 105px (including 1024). Tighter gap/padding, nowrap, and hide the YouTube "channel" word in this band only, so one row fits with no overflow. */
+@media (min-width:861px) and (max-width:1099px){
+  .site-header .wrap{flex-wrap:nowrap;gap:8px}
+  .site-nav{gap:8px;flex-wrap:nowrap}
+  .site-nav .header-cta{padding:8px 10px}
+  .header-link span{display:none}
+}
+/* N-2: wrapped button labels were left-aligned inside the centred flex box. */
+.button{text-align:center}
