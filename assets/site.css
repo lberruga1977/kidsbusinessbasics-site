@@ -376,7 +376,7 @@ picture{display:block}
   .site-nav .header-cta{padding:8px 14px}
 }
 /* N-1: between 861 and ~1070 the header still wrapped to 105px (including 1024). Tighter gap/padding, nowrap, and hide the YouTube "channel" word in this band only, so one row fits with no overflow. */
-@media (min-width:861px) and (max-width:1099px){
+@media (min-width:768px) and (max-width:1099px){
   .site-header .wrap{flex-wrap:nowrap;gap:8px}
   .site-nav{gap:8px;flex-wrap:nowrap}
   .site-nav .header-cta{padding:8px 10px}
