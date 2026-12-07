@@ -20,10 +20,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Maya and Leo, the visual hosts of Kids Business Basics, with the words Kids Business Basics and One idea. Five minutes.">
 <meta property="og:site_name" content="Kids Business Basics">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy note | Kids Business Basics">
 <meta name="twitter:description" content="Privacy note for the Kids Business Basics email list for parents and caregivers aged 18 or older.">
 <meta name="twitter:image" content="https://kidsbusinessbasics.com/assets/og-card-1200x630.png">
+<meta name="twitter:image:alt" content="Maya and Leo, the visual hosts of Kids Business Basics, with the words Kids Business Basics and One idea. Five minutes.">
 <style>
 /* Page-scoped styles. */
 .privacy-note{max-width:720px;padding:28px 0 72px}
@@ -44,6 +46,7 @@
     <a class="header-link" href="/blog/">Blog</a>
     <a class="header-link" href="/teachers/">Teachers</a>
     <a class="header-link" href="https://www.youtube.com/@KidsBusinessBasicsChannel">YouTube<span>&nbsp;channel</span>&nbsp;↗</a>
+    <a class="button header-cta" href="https://kids-business-basics-grkzf8.subscribepage.io/?utm_source=kbb-site&utm_medium=site-button&utm_campaign=starter-kit&utm_content=privacy-header" data-goatcounter-click="cta-header-starter-kit-privacy" data-goatcounter-title="Header button: Get the free Starter Kit (privacy)">Get the free Starter Kit</a>
   </nav>
 </div></header>
 <main id="main" class="wrap">
@@ -71,7 +74,7 @@
 <footer><div class="wrap">
   <p class="footer-brand">Kids Business Basics · One idea. Five minutes.</p>
   <p class="notice">Kids Business Basics provides educational content, not personalized financial, investment, tax or legal advice. Examples are simplified and no earnings, financial or learning outcomes are guaranteed. Please supervise children during real purchases, selling and any sharing of personal information.</p>
-  <p>This page has no advertising scripts or cookies. A cookieless visitor counter (GoatCounter) counts page visits; see the <a href="/privacy/">Privacy note</a>. The YouTube link opens an external service.</p>
+  <p>This page has no advertising scripts or cookies. A cookieless visitor counter (GoatCounter) counts page visits; see the <a href="/privacy/">Privacy note</a>. The YouTube link opens an external service. The email sign-up buttons open our signup page, hosted by MailerLite.</p>
   <p><a href="/privacy/">Privacy note</a></p>
 </div></footer>
 <script>
@@ -106,8 +109,10 @@
         return data
       }
       window.goatcounter.count()
+      if (window.goatcounter.bind_events) window.goatcounter.bind_events()
     }, 50)
   })()
 </script>
+<script src="/assets/kbb-signup.js" defer></script>
 </body>
 </html>

@@ -5,23 +5,78 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gift Money pack — Kids Business Basics</title>
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="refresh" content="0; url=https://shop.kidsbusinessbasics.com/l/gift-money-pack">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<noscript><meta http-equiv="refresh" content="0; url=https://shop.kidsbusinessbasics.com/l/gift-money-pack"></noscript>
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
 <link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="stylesheet" href="/assets/site.css">
-<script>
-  location.replace("https://shop.kidsbusinessbasics.com/l/gift-money-pack");
-</script>
+<style>main.stub{padding-top:56px;padding-bottom:64px}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/"><img src="/assets/icon-96.png" alt="" width="44" height="44">Kids Business Basics</a>
 </div></header>
-<main id="main" class="wrap">
+<main id="main" class="wrap stub">
   <h1>Gift Money pack</h1>
   <p class="intro">Continue to the Kids Business Basics Gift Money pack.</p>
-  <p><a class="button" href="https://shop.kidsbusinessbasics.com/l/gift-money-pack">Open the Gift Money pack</a></p>
+  <p><a class="button" id="shop-link" href="https://shop.kidsbusinessbasics.com/l/gift-money-pack">Open the Gift Money pack</a></p>
 </main>
+<footer><div class="wrap">
+  <p class="footer-brand">Kids Business Basics · One idea. Five minutes.</p>
+  <p class="notice">Kids Business Basics provides educational content, not personalized financial, investment, tax or legal advice. Examples are simplified and no earnings, financial or learning outcomes are guaranteed. Please supervise children during real purchases, selling and any sharing of personal information.</p>
+  <p>This page has no advertising scripts or cookies. A cookieless visitor counter (GoatCounter) counts page visits; see the <a href="/privacy/">Privacy note</a>. The Gift Money pack link opens Gumroad, an external store.</p>
+  <p><a href="/privacy/">Privacy note</a></p>
+</div></footer>
+<script>
+  window.goatcounter = {
+    path: function(p) { return location.pathname },
+    referrer: function(r) {
+      if (!r) return r
+      try {
+        var u = new URL(r, location.href)
+        if (u.protocol !== 'http:' && u.protocol !== 'https:') return r
+        return u.origin + u.pathname
+      } catch (e) {
+        return String(r).split('?')[0].split('#')[0]
+      }
+    },
+    no_onload: true,
+    no_events: true
+  }
+</script>
+<script data-goatcounter="https://kidsbusinessbasics.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+  /* Hand-off to the shop: keep the visitor's query string and hash (UTMs, codes), count the visit first. */
+  (function () {
+    var dest = "https://shop.kidsbusinessbasics.com/l/gift-money-pack" + location.search + location.hash
+    var link = document.getElementById("shop-link")
+    if (link) link.href = dest
+    var done = false
+    function go() { if (done) return; done = true; location.replace(dest) }
+    var started = Date.now()
+    var t = setInterval(function () {
+      var g = window.goatcounter
+      if (g && g.get_data && g.count) {
+        clearInterval(t)
+        try {
+          var orig = g.get_data
+          g.get_data = function (vars) {
+            var data = orig.call(this, vars)
+            var m = /(?:^|[?&])utm_campaign=([^&]*)/i.exec(location.search || '')
+            data.q = m ? ('?utm_campaign=' + m[1]) : ''
+            return data
+          }
+          g.count()
+        } catch (e) {}
+        setTimeout(go, 200)
+      } else if (Date.now() - started > 1200) {
+        clearInterval(t)
+        go()
+      }
+    }, 40)
+  })()
+</script>
 </body>
 </html>

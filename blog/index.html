@@ -108,6 +108,7 @@
     <a class="header-link" aria-current="page" href="/blog/">Blog</a>
     <a class="header-link" href="/teachers/">Teachers</a>
     <a class="header-link" href="https://www.youtube.com/@KidsBusinessBasicsChannel">YouTube<span>&nbsp;channel</span>&nbsp;↗</a>
+    <a class="button header-cta" href="https://kids-business-basics-grkzf8.subscribepage.io/?utm_source=kbb-site&utm_medium=site-button&utm_campaign=starter-kit&utm_content=blog-header" data-goatcounter-click="cta-header-starter-kit-blog" data-goatcounter-title="Header button: Get the free Starter Kit (blog)">Get the free Starter Kit</a>
   </nav>
 </div></header>
 <main id="main" class="wrap">
@@ -182,13 +183,13 @@
     <h2 id="grownups-title">For grown-ups</h2>
     <p>Short notes for parents and caregivers, on a separate page made for grown-ups.</p>
   </div>
-  <a class="button" href="https://kids-business-basics-grkzf8.subscribepage.io">For grown-ups: get free money tips</a>
+  <a class="button" href="https://kids-business-basics-grkzf8.subscribepage.io/?utm_source=kbb-site&utm_medium=site-button&utm_campaign=starter-kit&utm_content=blog-grownups" data-goatcounter-click="cta-grownups-blog" data-goatcounter-title="Grown-ups button: get free money tips (blog)">For grown-ups: get free money tips</a>
 </section>
 </main>
 <footer><div class="wrap">
   <p class="footer-brand">Kids Business Basics · One idea. Five minutes.</p>
   <p class="notice">Kids Business Basics provides educational content, not personalized financial, investment, tax or legal advice. Examples are simplified and no earnings, financial or learning outcomes are guaranteed. Please supervise children during real purchases, selling and any sharing of personal information.</p>
-  <p>This page has no advertising scripts or cookies. A cookieless visitor counter (GoatCounter) counts page visits; see the <a href="/privacy/">Privacy note</a>. YouTube links open an external service. The "For grown-ups" button opens our email signup page, hosted by MailerLite.</p>
+  <p>This page has no advertising scripts or cookies. A cookieless visitor counter (GoatCounter) counts page visits; see the <a href="/privacy/">Privacy note</a>. YouTube links open an external service. The email sign-up buttons open our signup page, hosted by MailerLite.</p>
   <p><a href="/privacy/">Privacy note</a></p>
 </div></footer>
 
@@ -224,8 +225,10 @@
         return data
       }
       window.goatcounter.count()
+      if (window.goatcounter.bind_events) window.goatcounter.bind_events()
     }, 50)
   })()
 </script>
+<script src="/assets/kbb-signup.js" defer></script>
 </body>
 </html>
